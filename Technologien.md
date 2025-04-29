@@ -11,5 +11,5 @@
 ## Datenabgriff
 ### 1. API
 ### 2. RSS Feed
-### 3. Web-Scraping
+### (3. Web-Scraping)
 
