@@ -6,21 +6,21 @@ Ziel der Arbeit ist daher eine Web-Anwendung, die auf Anhieb alle wichtigen, off
 
 ## Forschungsfrage
 
-Inwiefern kann eine Webanwendung Informationen und Dokumente für Immigranten in einer fremden Stadt aktuell, sicher und validiert bereitstellen? 
+_Inwiefern kann eine Webanwendung Informationen und Dokumente für Immigranten in einer fremden Stadt aktuell, sicher und validiert bereitstellen? _
 
 ## Methodisches Vorgehen 
 
 ### Recherche und Analyse 
 
-    Analyse bestehender Informationsportale für Neuankömmlinge (z. B. städtische Portale, Willkommens-Apps) 
+    * Analyse bestehender Informationsportale für Neuankömmlinge (z. B. städtische Portale, Willkommens-Apps) 
 
-    Untersuchung von Möglichkeiten zur automatisierten Aktualisierung von Daten (z. B. durch Anbindung an Open-Data-Quellen, APIs, RSS-Feeds, ...) 
+    * Untersuchung von Möglichkeiten zur automatisierten Aktualisierung von Daten (z. B. durch Anbindung an Open-Data-Quellen, APIs, RSS-Feeds, ...) 
 
-    Identifikation von Nutzerbedürfnissen (z. B. Sprache, Barrierefreiheit) 
+    * Identifikation von Nutzerbedürfnissen (z. B. Sprache, Barrierefreiheit) 
 
 ### Konzeption und Prototyping 
 
-    Erstellung eines Konzepts, das aufzeigt, wie Informationen und Dokumente strukturiert und aktuell gehalten werden können 
+    * Erstellung eines Konzepts, das aufzeigt, wie Informationen und Dokumente strukturiert und aktuell gehalten werden können 
 
     Entwicklung eines Prototyps mit folgenden Funktionen: 
 
