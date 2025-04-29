@@ -1,4 +1,3 @@
-|Woche|Ergebnis|
-|--|--|
-|1|+ Hallo
-+ Hallo|
+<ul>
+<li>Hallo</li>
+</ul>
