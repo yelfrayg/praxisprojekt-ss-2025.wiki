@@ -7,5 +7,5 @@ Ziel dieses Praxisprojekts ist es, eine benutzerfreundliche Web-Anwendung zu ent
 Darüber hinaus ermöglicht die Integration von aktuellen Datenquellen, etwa über APIs oder RSS-Feeds, eine aktuelle Informationslage zu rechtlichen Änderungen, Fristen oder Ansprechpartnern. Damit wird nicht nur die Selbstständigkeit gefördert, sondern auch die Erleichterung von Behörden gefördert.
 
 ## Kontext
-Prüfer: Christian Noss ([Klick mich!](https://christiannoss.de/de))
+Prüfer: Christian Noss ([Klick mich!](https://christiannoss.de/de)) <br>
 Student: Yassin El Fraygui ([Klick mich](https://github.com/Yasabi04))
