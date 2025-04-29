@@ -1,7 +1,7 @@
 <thead>
   <tr>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
+    <th class="tg-0lax">hoh</th>
+    <th class="tg-0lax">qpjqwo</th>
   </tr></thead>
 <tbody>
   <tr>
