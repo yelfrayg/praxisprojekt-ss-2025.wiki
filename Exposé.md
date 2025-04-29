@@ -11,12 +11,9 @@ _Inwiefern kann eine Webanwendung Informationen und Dokumente für Immigranten i
 ## Methodisches Vorgehen 
 
 ### Recherche und Analyse 
-
-    * Analyse bestehender Informationsportale für Neuankömmlinge (z. B. städtische Portale, Willkommens-Apps) 
-
-    * Untersuchung von Möglichkeiten zur automatisierten Aktualisierung von Daten (z. B. durch Anbindung an Open-Data-Quellen, APIs, RSS-Feeds, ...) 
-
-    * Identifikation von Nutzerbedürfnissen (z. B. Sprache, Barrierefreiheit) 
+* Analyse bestehender Informationsportale für Neuankömmlinge (z. B. städtische Portale, Willkommens-Apps) 
+* Untersuchung von Möglichkeiten zur automatisierten Aktualisierung von Daten (z. B. durch Anbindung an Open-Data-Quellen, APIs, RSS-Feeds, ...) 
+* Identifikation von Nutzerbedürfnissen (z. B. Sprache, Barrierefreiheit) 
 
 ### Konzeption und Prototyping 
 
