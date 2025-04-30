@@ -6,9 +6,15 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td><li>h
-</li></td></tr>
-    <tr><td>2</td><td>Inhalt 2</td></tr>
+    <tr><td>1</td><td>
+<li>Erstellung des Themenfeldclusters</li>
+<li>Recherche</li>
+<li>Erstellung Concept Map</li>
+</td></tr>
+    <tr><td>2</td><td>
+<li>Zielgruppenanalyse</li>
+<li>User Stories</li>
+</td></tr>
     <tr><td>3</td><td>Inhalt 3</td></tr>
     <tr><td>4</td><td>Inhalt 4</td></tr>
     <tr><td>5</td><td>Inhalt 5</td></tr>
