@@ -1,4 +1,4 @@
 # Einführung Proof Of Concepts
-## POC 1
-## POC 2
-## POC 3
+## Mehrsprachigkeit mit API Einbindung
+## Mehrsprachigkeit mit stat. JSON Dateien
+## Dokumentenanzeige
