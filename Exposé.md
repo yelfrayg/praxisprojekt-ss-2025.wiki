@@ -8,7 +8,7 @@ Ziel der Arbeit ist daher eine Web-Anwendung, die auf Anhieb alle wichtigen, off
 
 ## Forschungsfrage
 
-_Inwiefern kann eine Webanwendung Informationen und Dokumente für Immigranten in einer fremden Stadt aktuell, sicher und validiert bereitstellen? _
+Inwiefern kann eine Webanwendung Informationen und Dokumente für Immigranten in einer fremden Stadt aktuell, sicher und validiert bereitstellen?
 
 ## Methodisches Vorgehen 
 
