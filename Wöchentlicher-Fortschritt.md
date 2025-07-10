@@ -6,22 +6,90 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td>
-<li>Erstellung des Themenfeldclusters</li>
-<li>Recherche</li>
-<li>Erstellung Concept Map</li>
-</td></tr>
-    <tr><td>2</td><td>
-<li>Zielgruppenanalyse</li>
-<li>User Stories</li>
-</td></tr>
-    <tr><td>3</td><td>Inhalt 3</td></tr>
-    <tr><td>4</td><td>Inhalt 4</td></tr>
-    <tr><td>5</td><td>Inhalt 5</td></tr>
-    <tr><td>6</td><td>Inhalt 6</td></tr>
-    <tr><td>7</td><td>Inhalt 7</td></tr>
-    <tr><td>8</td><td>Inhalt 8</td></tr>
-    <tr><td>9</td><td>Inhalt 9</td></tr>
-    <tr><td>10</td><td>Inhalt 10</td></tr>
+    <tr>
+      <td>1</td>
+      <td>
+        <ul>
+          <li>Erstellung des Themenfeldclusters</li>
+          <li>Recherche</li>
+          <li>Erstellung einer Concept Map</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>
+        <ul>
+          <li>Zielgruppenanalyse</li>
+          <li>Erarbeitung von User Stories</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>
+        <ul>
+          <li>Erstellung erster Konzepte zur Übersetzung von Dokumenten</li>
+          <li>Untersuchung zur Darstellung und Übersetzung von PDF-Dokumenten</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>
+        <ul>
+<li>Sammeln von Projekttiteln und Forschungsfragen</li>
+          <li>Sammeln von Alternativen zu KI-Übersetzungen</li>
+          <li>Ideensammlung für API-Einbindung (s. DeepL)</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>
+        <ul>
+          <li>Implementierung eines einfachen Frontends mit (Platzhalter-) Dokumenten</li>
+<li>Dynamisches Laden von Dokumenten aus JSON-Datei</li>
+<li>Erste Tests mit Rendering von PDF-Dokumenten mithilfe von PDF.js</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>
+        <ul>
+          <li>Test von statischen Texten mithilfe von DeepL-API</li>
+          <li>Beginn der Backend Planung</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>
+        <ul>
+          <li>(Test) Server-seitige Implementierung von API-Abfragen</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>
+        <ul>
+          <li>Aufstellen der POCs</li>
+          <li>Aufstellen von Technologien</li>
+          <li>Sammeln von kontextrelevanten Quellen + Informationen</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>
+        <ul>
+          <li>Fertigstellen von Titel und Fragestellung</li>
+          <li>Anpassen der POCs</li>
+          <li>Festsetzung von Technologien</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
