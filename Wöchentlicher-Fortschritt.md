@@ -91,5 +91,23 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>10</td>
+      <td>
+        <ul>
+          <li>**Offizieller Start des Projekts**</li>
+          <li>Meeting mit [SUMM AI](https://summ-ai.com/) für Alternativlösung gegen ollama</li>
+          <li>Erstellen von POCs (DEEPL und Datenbank)</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>
+        <ul>
+          <li>Erstellen von POC (Leichte Sprache und Handlungsanweisungen)</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
