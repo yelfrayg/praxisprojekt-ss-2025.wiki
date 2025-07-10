@@ -1,11 +1,15 @@
-# Einführung
+# Willkommen im Wiki von SETTLE!
 
-Die Ankunft in einer neuen Stadt stellt für Immigranten und Geflüchtete eine große Herausforderung dar – insbesondere, wenn sie mit einer unbekannten Sprache, komplexen Verwaltungsstrukturen und fehlender Orientierung konfrontiert sind. Viele wichtige Informationen und Dokumente liegen ausschließlich auf Deutsch vor und sind schwer verständlich, was zu Verzögerungen bei Anträgen, Frustration und Unsicherheit führen kann.
+Die Ankunft in einer neuen Stadt stellt für Zuwanderer und Geflüchtete eine große Herausforderung dar – insbesondere, wenn sie mit einer unbekannten Sprache, komplexen Verwaltungsstrukturen und fehlender Orientierung konfrontiert sind. Viele wichtige Informationen und Dokumente liegen entweder  ausschließlich auf Deutsch vor oder/und sind schwer verständlich, was zu Verzögerungen bei Anträgen und Unsicherheit führen kann.
 
-Ziel dieses Praxisprojekts ist es, eine benutzerfreundliche Web-Anwendung zu entwickeln, die Immigranten und Geflüchteten dabei hilft, schnell Fuß zu fassen und sich in ihrer neuen Umgebung besser zurechtzufinden. Im Zentrum der Anwendung steht die digitale Bereitstellung und Übersetzung wichtiger Dokumente, wie z. B. Asylverträge oder Aufenthaltstitel. Mithilfe von künstlicher Intelligenz oder statischen Übersetzungen (z. B. über JSON-Dateien) sollen Inhalte verständlich aufbereitet und bei Bedarf erklärt werden.
+Ziel dieses Praxisprojekts ist es, eine benutzerfreundliche Web-Anwendung zu entwickeln, die es Nutzern ermöglicht, auf wichtige Dokumente (s. Asylanträge, Visum, Arbeitserlaubnis, etc.) zuzugreifen. Zu den Funktionen gehören eine Übersetzungsfunktion mit der Inhalte von Beamten-Deutsch in eine andere Sprache übersetzt werden können, sowie im weiteren Verlauf eine potenziell durch KI erzeugte Handlungsanweisung, die dem Nutzer bei Rückfragen assistieren kann.
 
-Darüber hinaus ermöglicht die Integration von aktuellen Datenquellen, etwa über APIs oder RSS-Feeds, eine aktuelle Informationslage zu rechtlichen Änderungen, Fristen oder Ansprechpartnern. Damit wird nicht nur die Selbstständigkeit gefördert, sondern auch die Erleichterung von Behörden gefördert.
+Darüber hinaus können Übersetzungen und Handlungsanweisungen gespeichert werden, um so eine höhere Nutzerfreundlichkeit zu erreichen.
 
-## Kontext
+
+
+# Kontext
+## Beteiligte Personen
+
 Prüfer: Christian Noss ([Klick mich!](https://christiannoss.de/de)) <br>
 Student: Yassin El Fraygui ([Klick mich](https://github.com/Yasabi04))
