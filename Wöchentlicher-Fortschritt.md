@@ -109,5 +109,14 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>12</td>
+      <td>
+        <ul>
+          <li>**Überarbeitung Feedback**</li>
+          <li>Erstellen von Use Cases + Überarbeitung User Flows</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
