@@ -118,5 +118,14 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>13</td>
+      <td>
+        <ul>
+          <li>Erste Anfänge Design und Prototyp</li>
+          <li>Erstellen von Use Cases + Überarbeitung User Flows</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
