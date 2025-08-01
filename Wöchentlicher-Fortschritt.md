@@ -127,5 +127,14 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>14</td>
+      <td>
+        <ul>
+          <li>Serverseitige Einbindung von Docker, sowie Datenbank und weiterer Backend Logik</li>
+          <li>...</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
