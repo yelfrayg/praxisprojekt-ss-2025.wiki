@@ -131,8 +131,17 @@
       <td>14</td>
       <td>
         <ul>
-          <li>Serverseitige Einbindung von Docker, sowie Datenbank und weiterer Backend Logik</li>
-          <li>...</li>
+          <li>Erhalt von Server</li>
+          <li>Erste server-seitige Anbindung von Backend und DB</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>
+        <ul>
+          <li>Implementierung von Docker (Server)</li>
+          <li>Serverseitige Implementierung von Multer -> File-Uploads</li>
         </ul>
       </td>
     </tr>
