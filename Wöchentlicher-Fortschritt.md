@@ -145,5 +145,14 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>15</td>
+      <td>
+        <ul>
+          <li>Anbindung von Ollama</li>
+          <li>Erster Versuch Zertifizierung für HTTPS</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
