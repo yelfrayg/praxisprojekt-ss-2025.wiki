@@ -146,7 +146,7 @@
       </td>
     </tr>
     <tr>
-      <td>15</td>
+      <td>16</td>
       <td>
         <ul>
           <li>Anbindung von Ollama</li>
