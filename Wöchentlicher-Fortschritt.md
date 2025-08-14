@@ -154,5 +154,15 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>17</td>
+      <td>
+        <ul>
+          <li>Ändern von LLM (llama3 -> qwen2.5:7b)</li>
+          <li>Server Zertifizierung mit ngrok</li>
+          <li>Start Dokumentation mit LaTex</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
