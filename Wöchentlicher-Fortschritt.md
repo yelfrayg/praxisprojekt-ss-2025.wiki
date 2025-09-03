@@ -164,5 +164,16 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>18</td>
+      <td>
+        <ul>
+          <li>Test von bestehendem Code + Docker auf neuem Server -> Probleme bestehen weiter</li>
+          <li>Erster Test mit Modelfile</li>
+          <li>Start Mobile Development</li>
+          <li>Lösung DeepL: Errichtung von lokalem Server für Übersetzer</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
