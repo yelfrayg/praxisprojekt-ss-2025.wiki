@@ -175,5 +175,15 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>19</td>
+      <td>
+        <ul>
+          <li>Umstellung auf neuen Server -> Weniger Probleme!</li>
+          <li>Hinzufügen von Upload Seite</li>
+          <li>Ändern von qwen2.5:7b auf qwen2.5:1.5b (Kleiner und schneller)</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
