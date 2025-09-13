@@ -1,8 +1,8 @@
 ## Übersetzungen
 ### DeepL-API
 * Was
-## Handlungsanweisungen
-### (ollama)
+## Erklärungen und Handlungsanweisungen
+### ollama und qwen
 ## Dokumentendarstellung
 ### PDF24
 ## Dokumentenverwaltung/-speicherung
