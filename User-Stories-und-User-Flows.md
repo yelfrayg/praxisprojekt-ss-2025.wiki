@@ -13,3 +13,7 @@
 ## User Flows
 
 <img alt="UserflowSpracherkennung" src="https://github.com/user-attachments/assets/122dd2ea-33a9-47e5-9bec-a22540d87496" />
+[Link zum User Flow - Spracherkennung](https://www.figma.com/board/2qpZEaK5UtLBe1XNNlDAFu/Praxisprojekt-SS-2025?node-id=126-1456&t=Leeuc2nU4cGVXupD-4)
+
+<img alt="UserflowTeiluebersetzung" src="https://github.com/user-attachments/assets/1a6bcba0-9b51-4f03-8f6c-0a742a9a5a70" />
+[Link zum User Flow - Teilübersetzung und Bearbeitung](https://www.figma.com/board/2qpZEaK5UtLBe1XNNlDAFu/Praxisprojekt-SS-2025?node-id=126-2140&t=Leeuc2nU4cGVXupD-4)
