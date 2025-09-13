@@ -12,4 +12,4 @@
 10. Als Nutzer möchte ich, dass die Anwendungsoberfläche automatisch die wichtigsten Dokumente anzeigt, die ich gerade benötige (z. B. nach dem Einreichen eines Asylantrags), damit ich keine wichtigen Schritte verpasse.
 ## User Flows
 
-<img width="5444" height="1568" alt="UserflowSpracherkennung" src="https://github.com/user-attachments/assets/122dd2ea-33a9-47e5-9bec-a22540d87496" />
+<img alt="UserflowSpracherkennung" src="https://github.com/user-attachments/assets/122dd2ea-33a9-47e5-9bec-a22540d87496" />
