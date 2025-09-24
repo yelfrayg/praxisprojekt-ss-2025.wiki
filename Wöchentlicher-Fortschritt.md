@@ -185,5 +185,14 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>20</td>
+      <td>
+        <ul>
+          <li>Hinzufügen von Mobile View</li>
+          <li>Weiter schreiben an Dokumentation</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
