@@ -1,6 +1,6 @@
 # Einleitung
 ## User Stories
-1. Als Nutzer möchte ich eine automatische Übersetzung des gesamten Dokuments erhalten, damit ich den Inhalt ohne Hilfe lesen kann.
+1. Als Nutzer möchte ich eine automatische Übersetzung des Dokuments erhalten, damit ich den Inhalt ohne Hilfe lesen kann.
 2. Als Nutzer möchte ich ein Dokument öffnen und zu jedem Abschnitt eine kurze Erklärung bekommen, damit ich komplexe Begriffe verstehe
 3. Als Nutzer möchte ich ein offizielles Dokument (z. B. Asylbescheid) einsehen können, damit ich es in meiner Muttersprache verstehen kann
 4. Als Nutzer möchte ich die Benutzeroberfläche in meiner Sprache umstellen können, damit ich die Anwendung leichter bedienen kann.
