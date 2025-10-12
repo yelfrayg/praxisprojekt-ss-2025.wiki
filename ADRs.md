@@ -28,7 +28,7 @@ Wir verwenden PostgreSQL als Datenbank und Prisma ORM für den Datenzugriff.
 ---
 
 
-# ADR 002: Entscheidung für DeepL als Übersetzungsservice
+# ADR2: Entscheidung für DeepL als Übersetzungsservice
 
 ## Status
 Akzeptiert
@@ -61,7 +61,7 @@ Ich verwende die DeepL API für alle automatischen Übersetzungen innerhalb der 
 ---
 
 
-# ADR 003: Entscheidung für lokale KI mit Ollama und Qwen
+# ADR3: Entscheidung für lokale KI mit Ollama und Qwen
 
 ## Status
 Akzeptiert
