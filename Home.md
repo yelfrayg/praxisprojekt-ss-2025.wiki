@@ -1,6 +1,6 @@
 # Willkommen im Wiki von SETTLE!
 
-Das Praxisprojekt SETTLE verfolgt das Ziel, Zuwanderern und Geflüchteten den Start in einer neuen Stadt zu erleichtern. Gerade in den ersten Wochen und Monaten stehen viele vor der Herausforderung, komplexe bürokratische Abläufe zu bewältigen – häufig in einer fremden Sprache und ohne ausreichende Unterstützung. Offizielle Dokumente wie Asylanträge, Visa oder Arbeitserlaubnisse liegen meist nur in deutscher Sprache vor und sind zusätzlich in schwer verständlichem Verwaltungsdeutsch verfasst. Dies führt nicht selten zu Missverständnissen, Verzögerungen bei Anträgen und Unsicherheiten im Alltag.
+Das Praxisprojekt SETTLE verfolgt das Ziel, Geflüchteten den Start in einer neuen Stadt zu erleichtern. Gerade in den ersten Wochen und Monaten stehen viele vor der Herausforderung, komplexe bürokratische Abläufe zu bewältigen – häufig in einer fremden Sprache und ohne ausreichende Unterstützung. Offizielle Dokumente wie Asylanträge, Visa oder Arbeitserlaubnisse liegen meist nur in deutscher Sprache vor und sind zusätzlich in schwer verständlichem Verwaltungsdeutsch verfasst. Dies führt nicht selten zu Missverständnissen, Verzögerungen bei Anträgen und Unsicherheiten im Alltag.
 
 Um diesen Problemen entgegenzuwirken, soll im Rahmen dieses Projekts eine benutzerfreundliche Web-Anwendung entwickelt werden, die den Zugang zu wichtigen Dokumenten erleichtert und diese verständlicher macht. Die Anwendung kombiniert drei zentrale Funktionen:
 
