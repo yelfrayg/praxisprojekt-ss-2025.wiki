@@ -194,5 +194,15 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>20</td>
+      <td>
+        <ul>
+          <li>Hinzufügen von Dowloadoption für Dokumente</li>
+          <li>Abschluss von Dokumentation</li>
+          <li>Fertigstellung des Projekts</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
